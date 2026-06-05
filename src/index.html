@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VS Code Editor</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div id="app">
+    <div class="editor-container">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div class="sidebar-header">
+          <h2>📁 Files</h2>
+          <button id="newFileBtn" class="btn-icon" title="New File">+</button>
+        </div>
+        <div id="fileExplorer" class="file-explorer"></div>
+      </div>
+
+      <!-- Main Editor -->
+      <div class="main-editor">
+        <!-- Tab Bar -->
+        <div class="tab-bar" id="tabBar"></div>
+
+        <!-- Editor -->
+        <div id="editor" class="editor"></div>
+      </div>
+
+      <!-- Status Bar -->
+      <div class="status-bar">
+        <span id="cursorPosition">Ln 1, Col 1</span>
+        <span id="fileSize">Size: 0 B</span>
+        <span id="fileType">Type: plaintext</span>
+        <button id="formatBtn" class="btn-small">Format Code</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
